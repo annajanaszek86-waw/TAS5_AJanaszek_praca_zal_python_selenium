@@ -1,0 +1,6 @@
+name,city,expected_text
+warszawa,Warszawa,Warszawa
+krakow,Kraków,Kraków
+gdansk,Gdańsk,Gdańsk
+wroclaw,Wrocław,Wrocław
+aleksandrow,Aleksandrów,Aleksandr
